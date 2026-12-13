@@ -1,64 +1,21 @@
-# Antigravity Video / Image-to-Video Prompts
-# Use these after ChatGPT generates the images (or with free stock images)
+# Antigravity motion prompts — Teluglish YouTube edit
 
-Upload the generated images + free stock images into Antigravity, then use the matching motion prompts below.
+Use the shot IDs in the [image prompts](chatgpt-image-prompts.md). Apply slow, clean motion in 16:9, using five to eight seconds per hero shot. Alternate with host, approved stock B-roll, and editable motion graphics for the longer sections. Preserve framing and image details. Generate movement and lighting only. Composite all text, maps, seat legends, numbers and counters in the editor.
 
----
+| Voiceover time | Shots | Image-to-video direction |
+|---|---|---|
+| 0:00–0:45 | 01A–01C | Push slowly along the empty chair row. Rack focus from canvas to background. Add a gentle slide past the ticket and phone. |
+| 0:45–2:30 | 02A–02C | Keep the card stacks stationary and drift the camera a few degrees. Hold the ticket plate steady during the share explanation and maintain a locked frame for the calculation. |
+| 2:30–5:00 | 03A–03D | Reveal the original silhouette with one slow lighting sweep. Track past the chair backs. Use a gentle phone push-in. Give the urban fan-event illustration subtle crowd parallax with a stable stage. |
+| 5:00–6:15 | 04A–04B | Move slowly from headphones to clock and hold steady on blank screens. Animate original comment cards in the editor. |
+| 6:15–7:30 | 05A–05C | Use a short lobby tracking shot, ease into an overhead auditorium view, then lock the camera as the three data figures appear. |
+| 7:30–9:30 | 06A–06C | Use a subtle crane push over the generic event crowd, a steady low-angle footwork insert, and a static hold on the three-column comparison. |
+| 9:30–10:00 | 07A | Make a slow pullback or use a held exterior with gentle pavement reflections. Leave title and end-card space clear. |
 
-## Scene 1 — Hook: Green Takeover
-**Image Prompt (reference):** Cinematic ultra-wide shot of rainy cyberpunk city with green billboards and hooded villain silhouette.
-**I2V Motion Prompt:**
-```
-Slow cinematic push-in camera movement through the crowd, billboards flickering with green neon energy, subtle rain falling in foreground, moody atmospheric lighting, smooth camera, 5-8 seconds
-```
+## Exact overlays for this cut
 
-## Scene 2 — $700M Stack
-**I2V Motion Prompt:**
-```
-Smooth orbital camera pan around the glowing 3D stacks of money, holographic numbers floating upward gently, crisp studio reflections, clean dark lighting, 6 seconds
-```
-
-## Scene 3 — Seoul Drone Show
-**I2V Motion Prompt:**
-```
-Slow sweeping drone-style flyover toward the glowing green drone formation, water ripples shimmering, subtle camera tilt up, cinematic aerial, 7 seconds
-```
-
-## Scene 4 — Green Doom Burger
-**I2V Motion Prompt:**
-```
-Slow 360-degree product turntable rotation, wisps of steam rising in slow motion, green neon rim light moving slightly, ultra-sharp commercial look, 5 seconds
-```
-
-## Scene 5 — Empty Chair
-**I2V Motion Prompt:**
-```
-Slow eerie zoom-in toward the empty chair, dust motes drifting through the spotlight, subtle camera shake, moody atmosphere, 6 seconds
-```
-
-## Scene 6 — Cinema Lobby
-**I2V Motion Prompt:**
-```
-Handheld-style smooth tracking shot gliding past excited moviegoers toward the glowing theater doors, energetic but controlled, cinematic depth of field, 6 seconds
-```
-
-## Scene 7 — Indian Festival Crowd
-**I2V Motion Prompt:**
-```
-Epic crane shot rising above the massive cheering crowd toward the glowing stage lights, confetti swirling in slow motion, golden and orange lighting, 8 seconds
-```
-
-## Scene 8 — Antarctic / Mythological
-**I2V Motion Prompt:**
-```
-Slow majestic aerial push-in across the icy landscape toward the glowing temple, aurora movement in the sky, epic scale, 7 seconds
-```
-
-## Editing / B-Roll Cues (for final edit)
-- Rapid 0.4s cuts in the hook with green-tinted social media UI overlays and a fast-ticking $700M counter.
-- Animate 50% / 40% / 25% pie-slice of a glowing movie ticket for the revenue split.
-- Pin-drop map animation: Tokyo → Seoul → London → Mumbai → San Diego with labels ($160K FINE, 503M VIEWS).
-- Comparison bar chart: India Advance Bookings (₹180 Cr) vs Dhurandhar 2 (₹148 Cr).
-- Split-screen stat cards for RRR, Pushpa 2, Ramayana, SSMB29.
-
-All clips should be generated in 16:9 and kept under 8–10 seconds for easy editing.
+- **Budget example:** $400M production + $300M marketing = $700M assumed cost. Show $700M ÷ 42% ≈ $1.67B worldwide gross in the theatrical-only example. Mark both inputs as assumptions.
+- **Trailer:** 503M views in 24 hours, as reported by Variety. Use a play-count icon and label it views.
+- **India advance bookings · 13 Dec 2026 · 1:00 pm IST:** ₹190.96 Cr across all show dates including blocked seats, ₹170.75 Cr across all show dates excluding blocked seats, ₹75.60 Cr for opening-day bookings excluding blocked seats. Credit Sacnilk via The Indian Express. Use a dated three-row card.
+- **Market examples:** Doomsday cast and trailer; Pushpa 2 trailer launch in Patna; RRR’s Naatu Naatu and its Original Song Oscar. Use plain title text and original icons.
+- Use “AI illustration” on generated visuals that accompany the Hyderabad and Patna event descriptions. Use “Illustrative B-roll” on generic stock where viewers could read it as footage of the named event.

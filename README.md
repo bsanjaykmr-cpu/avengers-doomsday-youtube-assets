@@ -1,24 +1,13 @@
-# Avengers: Doomsday — YouTube Video Assets
+# Avengers: Doomsday — Box Office Bytes YouTube assets
 
-**Repository for the 10-minute YouTube video script + image & video generation prompts.**
+The current edit follows the [Teluglish voiceover](script/voiceover-tenglish.md) and its seven timed sections.
 
-This repo contains everything needed so ChatGPT (image generation) and Antigravity (video generation) can work from the same source.
+- [Recording script](script/voiceover-tenglish.md)
+- [Scene-by-scene still image prompts](prompts/chatgpt-image-prompts.md)
+- [Matching Antigravity motion prompts and exact overlays](prompts/antigravity-video-prompts.md)
+- [Asset status and stock license register](assets/free-stock-images.md)
+- [Original English script draft](script/full-script.md)
 
-## Contents
+Generate the stills individually in 16:9 or select optional generic stock from the register. Match the Antigravity shot IDs to the stills. Add readable titles, illustration labels and numerical overlays in the edit.
 
-- `script/full-script.md` — Complete 10-minute narration script with timing and visual cues
-- `prompts/chatgpt-image-prompts.md` — Ready-to-copy prompts for ChatGPT / DALL-E image generation
-- `prompts/antigravity-video-prompts.md` — Scene-by-scene image-to-video and motion prompts for Antigravity
-- `assets/free-stock-images.md` — Copyright-free / free-to-use reference images from Unsplash, Pexels, Pixabay
-
-## How to use
-
-1. Share this repo link with ChatGPT.
-2. Ask ChatGPT to generate the images listed in `prompts/chatgpt-image-prompts.md`.
-3. Upload the generated images + free stock images into Antigravity.
-4. Use the corresponding prompts from `prompts/antigravity-video-prompts.md` to animate them.
-5. Edit according to the timing and B-roll cues in the main script.
-
-**Repo link:** https://github.com/bsanjaykmr-cpu/avengers-doomsday-youtube-assets
-
-Last updated: 2026-12-13
+Reviewed 13 December 2026. The status register lists the remaining generation and download work.
