@@ -14,6 +14,19 @@ Use $400M production + $300M marketing = $700M as assumed inputs. At 42% assumed
 
 Keep Variety’s 503M views in 24 hours for the first official trailer. Describe the KFC promotion as a collaboration announced for 100 participating countries with offerings varying by market. Describe the 2,000 Seoul drones as reported in the event announcement. Use Patna’s Pushpa 2 trailer event and Naatu Naatu’s Original Song Oscar as the Indian examples. Cut unverified salary, gossip and budget claims.
 
+## Reference stills supplied in the three-page collage
+
+Use the supplied Grok PDF privately as art direction. Verify the exact image source and usage permission before using a publisher's photograph or promotional still. Where that remains unresolved, use the existing original SVG cards or generated editorial imagery. Keep the natural host portrait beside one flat visual. Avoid using the collage as a video slide.
+
+| Placement | Reference and production direction |
+|---|---|
+| 0:00–0:08 and 1:20–3:00 | Page 1, Hyderabad cut-out. Use the green-lit cut-out silhouette as the same visual motif for a short hook insert and a longer companion still beside the host later. Match the moment to the [Hyderabad source card](../assets/v2/source-cards/hyderabad.svg). |
+| 1:20–3:00, cast-reveal line | Page 1, director chairs. Cut from a wide row to a close view of one chair. Reuse the original V1 chairs if the exact reference image is unavailable. Use the [D23 source card](../assets/v2/source-cards/chairs.svg) for the claim. |
+| 1:20–3:00, food collaboration | Pages 1–2, Dunkin’ menu and tin. Optional short companion insert, only if the narration introduces Dunkin’ separately from the KFC burger. Use [Dunkin’s announcement](https://news.dunkindonuts.com/news/dunkin-and-marvel-studios-avengers-doomsday-team-up-2026/) for the source note. Discuss the collaboration without inferring a backlash from the product image. |
+| 4:35–6:35, Indian marketing | Pages 2–3, KGF 2 outdoor hoardings and Kalki 2898 AD 3D LED. These are references for a brief outdoor-ad montage only if the narration mentions those films. Keep the current Patna and RRR visuals aligned to their own examples. |
+| Optional longer edit only | Page 2, Gaslamp Archway. Use only if adding properly sourced narration. [KGTV](https://www.10news.com/news/local-news/city-fines-company-160k-over-avengers-doomsday-comic-con-installation-on-gaslamp-sign) reported the $160,000 fine against the installing company Elevue. |
+| 0:32–1:20 and 3:00–4:35 | Use the existing [break-even graphic](../assets/v2/graphics/theatrical-break-even.svg) and [advance-booking graphic](../assets/v2/graphics/india-advance-bookings.svg). The attached PDF is a still-image collage and contains no numerical charts. |
+
 ## Timeline and motion
 
 | Timing | Edit |
