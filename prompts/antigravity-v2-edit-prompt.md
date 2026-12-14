@@ -35,6 +35,20 @@ Use the opening of [this Trakin Tech video](https://youtu.be/mq8VC3NHCv4?si=3vbf
 - Place the foreground title or number on its own editable layer. Use short titles with a 6–10-frame slide or scale and a quick ease-out. Match the entry to the spoken phrase. Use “HYPE → TICKETS?”, “$1.67B”, “503M VIEWS” and “INDIA ADVANCE BOOKINGS” on their corresponding beats. Use a Telugu-compatible font for captions and any Telugu titles.
 - Use the approved Box Office Bytes logo when provided. Otherwise use the exact channel name as an editable white wordmark. Put a brief centered mark over a clean cinema-exterior shot after the opening hook (about 0.8–1.2 seconds, with narration continuing). Use a small top-corner watermark around 10–15% opacity for the body. Use the opposite corner when source credits need that space. Bring the mark back on the closing card and keep the right-side YouTube end-screen area clear.
 
+## Camera zooms, reframing and motion sound
+
+Use [Nitish Rajput’s Flydubai video](https://youtu.be/Ce43Rt_h5jw) as a separate reference for documentary shot-scale changes and the sound paired with camera motion. Carry that approach throughout this edit, including clean frames with no animated text. The Trakin Tech reference continues to guide typography. Build the moves and source fresh licensed motion sounds. Use no footage or audio from either reference in the finished edit.
+
+| Doomsday beat | Camera movement | Motion sound |
+|---|---|---|
+| 0:00–0:08 · opening B-roll | Start wide, use one fast push-in on the cut-out or drone detail, then cut to the approved host framing. | Tight airy rush aligned to the moving shot, with a soft low hit when it settles. |
+| 0:08–1:20 · host and ticket math | Use stable medium framing for explanations. On the key question or payoff, punch in from about 100% to 106–109% in 7–12 frames, hold, then cut back to medium at the end of the thought. Keep the eye line fixed. | Subtle short swish on a deliberate move. Use silence on routine cuts. |
+| 1:20–3:00 · director chairs and Hyderabad | Move from the wide view into one chair or one cut-out detail over roughly 14–24 frames, then open back out to re-establish the larger event. | Short low whoosh on the inward drift. Use a lighter release sound on the outward move if it leads into a new scene. |
+| 3:00–4:35 · booking evidence | Start with the source card or chart fully legible. Push in slightly on the active row. Ease out so the full dated chart is readable again. Keep the title, source and captions fixed in screen space. | Soft camera sweep only where the framing changes meaningfully. Keep the row reveal’s UI tick separate. |
+| 4:35–7:20 · India examples and outro | Alternate wide campaign visuals with close detail inserts, then return to a stable host shot. Use one gentle pullback into the end-screen frame. | Airy release on the pullback. Let the voice and underscore carry the final line. |
+
+Keyframe the full shot or the active visual layer. Avoid scaling the text to simulate a camera move. Use natural easing with a clean stop and no bounce or jitter. Sound movement with a short pre-lap at the start of the zoom and place any impact at the settling frame. Use separate voiceover, music, camera-motion SFX, and text/graphic SFX tracks. Keep the motion cues below speech and leave breathing room between them.
+
 ## Timeline and motion
 
 | Timing | Edit |
