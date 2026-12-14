@@ -1,0 +1,31 @@
+# V2 master prompt — paste into Antigravity
+
+Build the Box Office Bytes Avengers: Doomsday photo-led explainer. Target 7:20 within 6–8 minutes. Export 1920×1080 at 30 fps with an SRT and editable project. Begin with [the new Teluglish draft](../script/teluglish-script.md) and apply the changes below before recording. Import the [V2 SVG pack](../assets/v2/README.md). Reuse selected V1 shots and cards where they fit.
+
+## Presenter identity and visual assets
+
+Load the local `Skodex Executive Office Portrait.webp` as the fixed face reference. Keep the exact same face, glasses (frame shape, colour and size), hairstyle (hairline, part and texture), skin tone and age across every shot. Preserve clothing if visible. Change camera framing, hand gestures and body pose only. Create five individual photorealistic 16:9 plates with the following poses: straight-to-camera intro, left-side open-hand gesture, right-side pointing, ticket in hand, and closing close-up. Use a charcoal cinema-analysis set with emerald accents. Keep the mouth relaxed and use separate Teluglish voiceover. Use a neutral studio plate as a named temporary placeholder if the portrait or a generated pose fails to load.
+
+A-roll is the photo-led presenter and voiceover. Use foreground subject cutouts, subtly moving background cards, slow push-ins and modest parallax. B-roll includes empty director chairs, an unbranded black-bun burger with green sauce, a generic Seoul-inspired river and drone lights, the Hyderabad and Patna event illustrations, stock ticket-counter footage and original dance footwork. C-roll consists of short detail inserts such as a ticket tear, clapper, phone tap and seat lights. Use plain-text film titles or original illustrative art where documented poster or footage permission is unavailable. Mark realistic event imagery “AI illustration”. Crop or blur unrelated film posters visible in the V1 box-office stock shot.
+
+## Figures and source overlays
+
+Use $400M production + $300M marketing = $700M as assumed inputs. At 42% assumed studio share, $700M ÷ 0.42 ≈ $1.67B worldwide gross in the theatrical-only model. Apply this correction in the narration, chart and outro. Remove unsupported global pre-sales and production-budget payback claims. At 1:00 pm IST on December 13, 2026, India advance bookings were ₹190.96 Cr across all show dates including blocked seats, ₹170.75 Cr across all show dates excluding blocked seats, and ₹75.60 Cr for opening day only excluding blocked seats. Keep the date and “Advance bookings” visible. Credit Sacnilk via The Indian Express and reveal each named SVG row when its figure is spoken.
+
+Keep Variety’s 503M views in 24 hours for the first official trailer. Describe the KFC promotion as a collaboration announced for 100 participating countries with offerings varying by market. Describe the 2,000 Seoul drones as reported in the event announcement. Use Patna’s Pushpa 2 trailer event and Naatu Naatu’s Original Song Oscar as the Indian examples. Cut unverified salary, gossip and budget claims.
+
+## Timeline and motion
+
+| Timing | Edit |
+|---|---|
+| 0:00–0:08 | Burger → drone lights → Hyderabad → presenter. Type on “HYPE → TICKETS?” |
+| 0:08–0:32 | Presenter left, source cards right. Use quick push-ins to reveal each reported claim. |
+| 0:32–1:20 | Ticket-in-hand pose, ticket split animation, then $1.67B graphic. |
+| 1:20–3:00 | Director chair close-ups, trailer view counter, and Hyderabad illustration. |
+| 3:00–4:35 | Ticket-counter B-roll, booked/blocked/available seat diagram, then dated figures with timed row reveals. |
+| 4:35–6:35 | Patna crowd and RRR footwork. Use the matching source cards. |
+| 6:35–7:20 | Presenter close-up, one $2B prediction question and final 15 seconds clear on the right for the end screen. |
+
+For source cards, begin with a paper scroll, stop on the line, push in slightly, then sweep the yellow highlight across the sentence in about 8–12 frames. Keep source and date legible. Use a crisp paper swipe on card entry, marker stroke on highlight, button tick on a number reveal, one modest bass hit on the hook and subtle whooshes at scene changes. Source sounds through [YouTube Audio Library](https://support.google.com/youtube/answer/3376882) or use documented licensed equivalents. Keep music under the voiceover. The three YouTube references guide transitions, layouts and pacing. Build the graphics and use separately sourced sound.
+
+Check Telugu text shaping, phone readability, numbers, voice sync, all five portrait plates and the end screen. Provide MP4, matching SRT, editable project, source credits and a list of any missing assets.

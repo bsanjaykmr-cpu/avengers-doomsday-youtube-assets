@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title">
+<title id="title">Doomsday menu collaboration</title>
+<rect width="1280" height="720" rx="18" fill="#F8F1DF"/><rect width="1280" height="120" fill="#112820"/>
+<g fill="#17241D" font-family="Georgia, serif">
+<text x="72" y="76" fill="#F8F1DF" font-size="28" letter-spacing="4">BOX OFFICE BYTES · SOURCE NOTE</text>
+<text x="72" y="180" font-size="33">KFC Newsroom</text><text x="1208" y="180" text-anchor="end" font-size="29">4 Nov 2026</text>
+<path d="M72 210h1136" stroke="#8C9688" stroke-width="2"/>
+<text x="72" y="302" font-size="54" font-weight="bold">Doomsday menu collaboration</text>
+<rect id="highlight-band" x="65" y="365" width="1150" height="84" rx="4" fill="#F4D65C"/>
+<text id="highlight-line" x="82" y="422" font-size="45" font-weight="bold">100 participating countries</text>
+<text x="72" y="525" font-size="31">Offerings vary by market.</text>
+<path d="M72 592h1136" stroke="#8C9688" stroke-width="2"/>
+<text x="72" y="649" font-family="Arial, sans-serif" font-size="23" fill="#42584D">EDITORIAL SUMMARY · global.kfc.com</text></g>
+</svg>
